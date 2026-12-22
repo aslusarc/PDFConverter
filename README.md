@@ -1,5 +1,3 @@
-Poniżej gotowy `README.md` po angielsku, odpowiedni do umieszczenia na GitHubie. Uwzględnia aplikację Java Swing, Apache PDFBox, trzy tryby jakości, obsługę GUI i CLI, Maven oraz tworzenie wersji `.exe` przez `jpackage`.
-
 # PDF Converter
 
 A lightweight Java desktop application that converts multiple images from a directory into a single multi-page PDF document.
@@ -42,7 +40,7 @@ To create a standalone Windows application:
 Clone the repository:
 
 ```
-git clone https://github.com/YOUR_USERNAME/PDFConverter.git
+git clone https://github.com/aslusarc/PDFConverter.git
 cd PDFConverter
 ```
 
@@ -173,11 +171,3 @@ PDFConverter/
 ```
 
 *Adjust the package directory above if your source code uses a different package name.*
-
-## License
-
-This project is available under the MIT License.
-
-See the `LICENSE` file for details.
-
-**Przed publikacją na GitHubie:** podmień `YOUR_USERNAME` na nazwę użytkownika GitHub i dodaj plik `LICENSE`, jeśli faktycznie chcesz udostępniać projekt na licencji MIT. Upewnij się też, że opis trybów jakości odpowiada aktualnej implementacji.
